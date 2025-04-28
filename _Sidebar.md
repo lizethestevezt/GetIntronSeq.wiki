@@ -11,7 +11,7 @@
 ## 🔍 Advanced Topics
 - [Input Requirements](Input-Requirements)
 - [Troubleshooting](Troubleshooting)
-- [🤝 Contributing](Contributing)
+- [Contributing](Contributing)
 
 ## 📬 Contact
 - [Contact and Support](Contact-and-Support)
