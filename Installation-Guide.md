@@ -44,4 +44,4 @@
    ```bash
    python main_v0.2.py --help
 
-   If you see the available options and usage instructions, everything is installed correctly!
+If you see the available options and usage instructions, everything is installed correctly!
