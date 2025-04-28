@@ -9,7 +9,7 @@ This tool is designed for researchers working on splicing, gene structure analys
    Introns are critical for studying regulatory mechanisms, alternative splicing, evolutionary divergence, and more.
 
 **Quick Overview:**
-
+![Workflow](https://github.com/user-attachments/assets/bcccb397-5f04-4a5d-a084-baec93ddfca0)
 
 📋 **What you’ll find here:**
 * Installation guide: Step-by-step how to install and set up GetIntronSeq.
