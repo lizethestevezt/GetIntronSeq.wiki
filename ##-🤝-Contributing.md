@@ -1,4 +1,3 @@
-## 🤝 Contributing
 We welcome contributions to improve GetIntronSeq! To contribute:
 1. Fork the repository: [github.com/lizethestevezt/GetIntronSeq](https://github.com/lizethestevezt/GetIntronSeq).
 2. Create a new branch for your changes:
