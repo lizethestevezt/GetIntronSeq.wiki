@@ -1,6 +1,6 @@
 # Contact and Support
 
-Thank you for using **GetIntronSeq**! If you have any questions, encounter issues, or want to contribute, feel free to reach out or explore the resources below.
+Thank you for using **GetIntronSeq**! If you have any questions, or want to contribute, feel free to reach out, and for issues please open an [Issue](https://github.com/lizethestevezt/GetIntronSeq/issues) on GitHub. Expect a reply within a few days.
 
 ---
 
